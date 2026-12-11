@@ -1,0 +1,12 @@
+{
+  "name": "hello-web",
+  "version": "1.0.0",
+  "description": "A minimal Express web application with a JSON API endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
